@@ -1,14 +1,14 @@
 {
   "project_info": {
-    "project_number": "967859530138",
-    "firebase_url": "https://proxy-default-rtdb.firebaseio.com",
-    "project_id": "app-proxy-sms",
-    "storage_bucket": "app-proxy-sms.firebasestorage.app"
+    "project_number": "374551751818",
+    "firebase_url": "https://sms-proxy-app-957b2-default-rtdb.firebaseio.com",
+    "project_id": "sms-proxy-app-957b2",
+    "storage_bucket": "sms-proxy-app-957b2.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:967859530138:android:3445a7dasadasdw4e501e3",
+        "mobilesdk_app_id": "1:374551751818:android:29dafc3355d31216f01173",
         "android_client_info": {
           "package_name": "com.example.sms_proxy_app"
         }
@@ -16,7 +16,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIdasdasdasddasdrklTRXRch0OspR5W0QTdasdsalx8"
+          "current_key": "AIzaSyA3tvLc56VEiDHkO18LfdKAesfCUKrX40o"
         }
       ],
       "services": {

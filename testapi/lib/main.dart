@@ -1,3 +1,4 @@
+import 'firebase_options.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -19,19 +20,12 @@ const bool useHiveStorage = false;
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-
-  // 0) Initialize Firebase (app-proxy-sms) for SMS Proxy Client testing
-  await Firebase.initializeApp(
-    options: const FirebaseOptions(
-      apiKey: 'AIdasdasdasddasdrklTRXRch0OspR5W0QTdasdsalx8',
-      appId: '1:967859530138:android:3445a7dasadasdw4e501e3',
-      messagingSenderId: '967859530138',
-      projectId: 'app-proxy-sms',
-      databaseURL: 'https://proxy-default-rtdb.firebaseio.com',
-      storageBucket: 'app-proxy-sms.firebasestorage.app',
-    ),
-  );
-
+  // 0) Initialize Firebase with MY project's options
+  if (Firebase.apps.isEmpty) {
+    await Firebase.initializeApp(
+      options: DefaultFirebaseOptions.currentPlatform,
+    );
+  }
   // 1) Initialize GetStorage Token Vault before starting the UI
   final storage = await Get.putAsync<TokenStorageService>(
     () => TokenStorageService().init(),
